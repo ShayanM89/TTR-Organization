@@ -1,6 +1,6 @@
 /* TTR front-end. Add your Supabase URL and publishable/anon key below. */
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://mhooukhirqsfiixftcya.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_E1Oahaw209nc5V1ybjDPdQ_uMV4IpWL";
 const CONFIGURED = !SUPABASE_URL.startsWith("YOUR_") && !SUPABASE_ANON_KEY.startsWith("YOUR_");
 const db = CONFIGURED ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 
